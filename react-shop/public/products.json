@@ -1,0 +1,272 @@
+[
+  {
+    "id": "p-mob-001",
+    "title": "Nova X1 5G Smartphone (8GB,128GB)",
+    "brand": "Nova",
+    "category": "Mobiles",
+    "price": 19999,
+    "mrp": 24999,
+    "rating": 4.4,
+    "reviews": 1287,
+    "popularity": 8950,
+    "thumbnail": "https://picsum.photos/seed/phone1/480/360",
+    "images": [
+      "https://picsum.photos/seed/phone1/960/720",
+      "https://picsum.photos/seed/phone1b/960/720",
+      "https://picsum.photos/seed/phone1c/960/720"
+    ],
+    "description": "Sleek 5G phone with AMOLED display, 5000mAh battery and 64MP camera.",
+    "specs": {
+      "Display": "6.6\" AMOLED 120Hz",
+      "Processor": "Octa-core 6nm",
+      "Battery": "5000 mAh",
+      "Camera": "64MP + 8MP + 2MP",
+      "OS": "Android 14"
+    },
+    "tags": ["5G", "AMOLED", "Fast Charging"]
+  },
+  {
+    "id": "p-mob-002",
+    "title": "Kite Z Pro 5G (6GB,128GB)",
+    "brand": "Kite",
+    "category": "Mobiles",
+    "price": 15999,
+    "mrp": 18999,
+    "rating": 4.2,
+    "reviews": 934,
+    "popularity": 7410,
+    "thumbnail": "https://picsum.photos/seed/phone2/480/360",
+    "images": [
+      "https://picsum.photos/seed/phone2/960/720",
+      "https://picsum.photos/seed/phone2b/960/720"
+    ],
+    "description": "Balanced performance, 120Hz display and 50MP main camera.",
+    "specs": {
+      "Display": "6.5\" IPS 120Hz",
+      "Processor": "Snap 6 Gen",
+      "Battery": "5000 mAh",
+      "Camera": "50MP + 2MP",
+      "OS": "Android 14"
+    },
+    "tags": ["Value", "5G"]
+  },
+  {
+    "id": "p-lap-001",
+    "title": "AeroBook 14 Laptop (i5,16GB,512GB SSD)",
+    "brand": "Aero",
+    "category": "Laptops",
+    "price": 48999,
+    "mrp": 62999,
+    "rating": 4.5,
+    "reviews": 543,
+    "popularity": 5120,
+    "thumbnail": "https://picsum.photos/seed/laptop1/480/360",
+    "images": [
+      "https://picsum.photos/seed/laptop1/960/720",
+      "https://picsum.photos/seed/laptop1b/960/720"
+    ],
+    "description": "Lightweight productivity laptop with 14\" FHD display and long battery life.",
+    "specs": {
+      "CPU": "Intel Core i5 12th Gen",
+      "RAM": "16 GB",
+      "Storage": "512 GB NVMe",
+      "Display": "14\" FHD IPS",
+      "Weight": "1.3 kg"
+    },
+    "tags": ["Work", "Lightweight"]
+  },
+  {
+    "id": "p-tv-001",
+    "title": "PixelView 55\" 4K Smart TV",
+    "brand": "PixelView",
+    "category": "Appliances",
+    "price": 34999,
+    "mrp": 49999,
+    "rating": 4.3,
+    "reviews": 812,
+    "popularity": 4620,
+    "thumbnail": "https://picsum.photos/seed/tv1/480/360",
+    "images": [
+      "https://picsum.photos/seed/tv1/960/720",
+      "https://picsum.photos/seed/tv1b/960/720"
+    ],
+    "description": "4K UHD TV with Dolby Audio and popular streaming apps built-in.",
+    "specs": {
+      "Resolution": "3840x2160",
+      "OS": "Android TV",
+      "Audio": "20W Dolby",
+      "HDMI": "3 ports"
+    },
+    "tags": ["4K", "Smart TV"]
+  },
+  {
+    "id": "p-fash-001",
+    "title": "AirStride Running Shoes",
+    "brand": "Stride",
+    "category": "Fashion",
+    "price": 2499,
+    "mrp": 3999,
+    "rating": 4.1,
+    "reviews": 271,
+    "popularity": 2980,
+    "thumbnail": "https://picsum.photos/seed/shoes1/480/360",
+    "images": [
+      "https://picsum.photos/seed/shoes1/960/720",
+      "https://picsum.photos/seed/shoes1b/960/720"
+    ],
+    "description": "Breathable mesh upper with cushioned sole for everyday runs.",
+    "specs": {
+      "Material": "Mesh + EVA",
+      "Weight": "240 g",
+      "Sole": "Rubber"
+    },
+    "tags": ["Sports", "Lightweight"]
+  },
+  {
+    "id": "p-aud-001",
+    "title": "SoundBeam Wireless Earbuds",
+    "brand": "SoundBeam",
+    "category": "Audio",
+    "price": 1999,
+    "mrp": 2999,
+    "rating": 4.0,
+    "reviews": 598,
+    "popularity": 3510,
+    "thumbnail": "https://picsum.photos/seed/buds1/480/360",
+    "images": [
+      "https://picsum.photos/seed/buds1/960/720",
+      "https://picsum.photos/seed/buds1b/960/720"
+    ],
+    "description": "Bluetooth 5.3 earbuds with ENC and 30H total playtime.",
+    "specs": {
+      "Bluetooth": "5.3",
+      "Battery": "30H case",
+      "Waterproof": "IPX5"
+    },
+    "tags": ["Wireless", "ENC"]
+  },
+  {
+    "id": "p-kit-001",
+    "title": "ChefPro 500W Mixer Grinder",
+    "brand": "ChefPro",
+    "category": "Kitchen",
+    "price": 1899,
+    "mrp": 2799,
+    "rating": 4.2,
+    "reviews": 402,
+    "popularity": 2210,
+    "thumbnail": "https://picsum.photos/seed/mixer1/480/360",
+    "images": [
+      "https://picsum.photos/seed/mixer1/960/720"
+    ],
+    "description": "3 jars, overload protection and stainless steel blades.",
+    "specs": {
+      "Power": "500 W",
+      "Jars": "3 (1.5L, 1L, 0.3L)"
+    },
+    "tags": ["Home", "Durable"]
+  },
+  {
+    "id": "p-watch-001",
+    "title": "PulseFit Smartwatch",
+    "brand": "Pulse",
+    "category": "Wearables",
+    "price": 2499,
+    "mrp": 3499,
+    "rating": 4.1,
+    "reviews": 713,
+    "popularity": 3870,
+    "thumbnail": "https://picsum.photos/seed/watch1/480/360",
+    "images": [
+      "https://picsum.photos/seed/watch1/960/720",
+      "https://picsum.photos/seed/watch1b/960/720"
+    ],
+    "description": "AMOLED display, SpO2, GPS and 100+ sports modes.",
+    "specs": {
+      "Display": "1.78\" AMOLED",
+      "Sensors": "SpO2, HR, GPS",
+      "Waterproof": "5 ATM"
+    },
+    "tags": ["Fitness", "AMOLED"]
+  },
+  {
+    "id": "p-fab-001",
+    "title": "Shirting Fabric (Pure Cotton) – per meter",
+    "brand": "WeaveCraft",
+    "category": "Clothing",
+    "price": 299,
+    "mrp": 399,
+    "rating": 4.3,
+    "reviews": 412,
+    "popularity": 12000,
+    "unitType": "meter",
+    "unitLabel": "per meter",
+    "qtyStep": 0.5,
+    "minQty": 0.5,
+    "thumbnail": "https://picsum.photos/seed/fabric1/480/360",
+    "images": [
+      "https://picsum.photos/seed/fabric1/960/720",
+      "https://picsum.photos/seed/fabric1b/960/720"
+    ],
+    "description": "Soft breathable cotton shirting fabric ideal for men's shirts. Sold per meter.",
+    "specs": {
+      "Width": "58 inches",
+      "Material": "100% Cotton",
+      "Pattern": "Solid",
+      "GSM": "150",
+      "Suitable For": "Men's Shirts"
+    },
+    "tags": ["Men", "Fabric", "Meter"]
+  },
+  {
+    "id": "p-fab-002",
+    "title": "Shirting Fabric (Poly-Cotton) – per meter",
+    "brand": "TexBlend",
+    "category": "Clothing",
+    "price": 219,
+    "mrp": 299,
+    "rating": 4.1,
+    "reviews": 286,
+    "popularity": 9800,
+    "unitType": "meter",
+    "unitLabel": "per meter",
+    "qtyStep": 0.25,
+    "minQty": 0.5,
+    "thumbnail": "https://picsum.photos/seed/fabric2/480/360",
+    "images": [
+      "https://picsum.photos/seed/fabric2/960/720"
+    ],
+    "description": "Durable poly-cotton shirting fabric with easy-care finish. Sold per meter.",
+    "specs": {
+      "Width": "60 inches",
+      "Material": "Poly-Cotton",
+      "Pattern": "Checks",
+      "GSM": "140",
+      "Suitable For": "Men's Shirts"
+    },
+    "tags": ["Men", "Fabric", "Meter"]
+  },
+  {
+    "id": "p-shirt-001",
+    "title": "Men's Classic Oxford Shirt",
+    "brand": "UrbanStitch",
+    "category": "Clothing",
+    "price": 999,
+    "mrp": 1499,
+    "rating": 4.2,
+    "reviews": 673,
+    "popularity": 9300,
+    "thumbnail": "https://picsum.photos/seed/shirt1/480/360",
+    "images": [
+      "https://picsum.photos/seed/shirt1/960/720",
+      "https://picsum.photos/seed/shirt1b/960/720"
+    ],
+    "description": "Classic oxford men's shirt with a regular fit and button-down collar.",
+    "specs": {
+      "Material": "100% Cotton",
+      "Fit": "Regular",
+      "Sleeve": "Full"
+    },
+    "tags": ["Men", "Shirts"]
+  }
+]

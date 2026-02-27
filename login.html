@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopHub • Login</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔐</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-bar">
+      <a class="logo" href="./index.html">
+        <span class="logo-badge">ShopHub</span>
+        <span class="muted">Back to home</span>
+      </a>
+      <div class="flex-spacer"></div>
+      <a class="cart-pill" href="./cart.html" aria-label="Cart">
+        <span>Cart</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container center-main">
+    <form id="form" class="panel panel-narrow">
+      <h2 class="no-margin">Login</h2>
+      <div class="muted">Demo login stores basic info locally</div>
+      <label>Email</label>
+      <input id="email" type="email" placeholder="you@example.com" required class="input">
+      <label>Password</label>
+      <input id="pass" type="password" placeholder="••••••••" required minlength="4" class="input">
+      <label>Name</label>
+      <input id="name" type="text" placeholder="Your name" class="input">
+      <div id="err" class="muted form-error"></div>
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </main>
+
+  <footer class="container footer">
+    <div>Made for demo • No payments/PII collected • © ShopHub</div>
+  </footer>
+
+  <script type="module" src="./assets/js/loginPage.js"></script>
+</body>
+</html>

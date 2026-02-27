@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopHub • Cart</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧺</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-bar">
+      <a class="logo" href="./index.html">
+        <span class="logo-badge">ShopHub</span>
+        <span class="muted">Back to home</span>
+      </a>
+      <div class="flex-spacer"></div>
+      <a id="login-link" class="btn btn-outline" href="./login.html">Login</a>
+      <div id="user-box" class="cart-pill hidden">
+        <span id="user-name"></span>
+        <button id="logout-link" class="btn-outline mini">Logout</button>
+      </div>
+      <a class="cart-pill" href="./cart.html" aria-label="Cart">
+        <span>Cart</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Your Cart</h2>
+    <div class="cart-layout">
+      <div>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Item</th>
+              <th>Title</th>
+              <th>Price</th>
+              <th>Qty</th>
+              <th>Total</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="tbody"></tbody>
+        </table>
+      </div>
+      <div class="totals">
+        <div class="total-line"><span class="muted">Subtotal</span><strong id="sub">₹0</strong></div>
+        <div class="total-line"><span class="muted">Shipping</span><strong id="ship">₹0</strong></div>
+        <div class="total-line"><span class="muted">Discount</span><strong id="disc">—</strong></div>
+        <div class="total-line total-pay"><span>Payable</span><span id="total">₹0</span></div>
+        <button id="checkout" class="btn">Checkout</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    <div>Made for demo • No payments/PII collected • © ShopHub</div>
+  </footer>
+
+  <script type="module" src="./assets/js/boot/cartPage.js"></script>
+</body>
+</html>

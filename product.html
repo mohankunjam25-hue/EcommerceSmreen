@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShopHub • Product</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-bar">
+      <a class="logo" href="./index.html">
+        <span class="logo-badge">ShopHub</span>
+        <span class="muted">Back to home</span>
+      </a>
+      <div class="flex-spacer"></div>
+      <a id="login-link" class="btn btn-outline" href="./login.html">Login</a>
+      <div id="user-box" class="cart-pill hidden">
+        <span id="user-name"></span>
+        <button id="logout-link" class="btn-outline mini">Logout</button>
+      </div>
+      <a class="cart-pill" href="./cart.html" aria-label="Cart">
+        <span>Cart</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="detail">
+      <div class="gallery">
+        <img id="big" alt="" class="img-bordered">
+        <div id="thumbs" class="thumbs"></div>
+      </div>
+      <div>
+        <h1 id="title" class="title"></h1>
+        <div class="muted" id="brand"></div>
+        <div class="my-10">
+          <span id="rating" class="rating"></span>
+        </div>
+        <div class="price my-10">
+          <div id="price" class="price-now"></div>
+          <div id="mrp" class="price-old"></div>
+          <div id="off" class="muted"></div>
+        </div>
+        <p id="desc"></p>
+        <div class="qty">
+          <label class="muted">Qty</label>
+          <input id="qty" class="input" type="number" inputmode="decimal" step="any" value="1">
+          <button id="add" type="button" class="btn">Add to Cart</button>
+        </div>
+        <div class="mt-16">
+          <h3>Specifications</h3>
+          <div id="specs" class="specs"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container footer">
+    <div>Made for demo • No payments/PII collected • © ShopHub</div>
+  </footer>
+
+  <script type="module" src="./assets/js/boot/productPage.js"></script>
+</body>
+</html>
